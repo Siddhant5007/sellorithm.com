@@ -387,21 +387,33 @@ $('#mb').onclick=()=>{const m=$('#mm');m.classList.toggle('hidden');m.classList.
 $('#cf').onsubmit=async e=>{
   e.preventDefault();
   const f=e.target, btn=f.querySelector('button[type=submit]'), ok=$('#ok');
-  if(f._honey.value) return;                 // spam trap
+  if(f._honey && f._honey.value) return;
   btn.disabled=true; btn.textContent='Sending…';
+  const data=Object.fromEntries(new FormData(f));
+  ok.textContent=''; ok.style.color='var(--acc2)';
   try{
     const r=await fetch('https://formsubmit.co/ajax/contact@sellorithm.com',{
       method:'POST',
       headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify(Object.fromEntries(new FormData(f)))
+      body:JSON.stringify(data)
     });
-    const d=await r.json();
-    if(!r.ok||!(d.success===true||d.success==='true')) throw new Error();
-    ok.textContent='Thank you! We’ve received your enquiry and will be in touch soon.';
-    ok.style.color='var(--acc2)'; f.reset();
+    const d=await r.json().catch(()=>({}));
+    console.log('FormSubmit response:', r.status, d);   // press F12 > Console to read it
+    if(r.ok && (d.success===true || d.success==='true')){
+      ok.textContent='Thank you! We’ve received your enquiry and will be in touch soon.';
+      f.reset();
+    }else{
+      throw new Error(d.message || ('HTTP '+r.status));
+    }
   }catch(err){
-    ok.textContent='Sorry, something went wrong. Please email us at contact@sellorithm.com or chat on WhatsApp.';
+    console.error(err);
     ok.style.color='#d9534f';
+    ok.textContent='Sorry, we couldn’t send this automatically ('+(err.message||'network error')+'). ';
+    const body=encodeURIComponent(Object.entries(data).filter(([k])=>k[0]!=='_').map(([k,v])=>k+': '+v).join('\n'));
+    const a=document.createElement('a');
+    a.href='mailto:contact@sellorithm.com?subject='+encodeURIComponent('New enquiry from Sellorithm website')+'&body='+body;
+    a.textContent='Click here to email us instead'; a.style.textDecoration='underline';
+    ok.appendChild(a);
   }
   ok.classList.remove('hidden');
   btn.disabled=false; btn.textContent='Book a Consultation';
