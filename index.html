@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Sellorithm | Amazon Growth & Profitability Agency</title>
+<meta name="description" content="Sellorithm helps brands build, manage and scale profitable Amazon businesses through PPC, SEO, listings and profitability analysis.">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#dcf3fb;--hero:#dcf3fb;--surf:#fff;--ink:#0B2A3C;--mute:#4A6577;--line:#B5DDEC;--navy:#0B2A3C;--navy2:#123A52;--acc:#0A7CA5;--acc2:#19C3A6;--bad:#F0566A;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070B16;--surf:#111A33;--ink:#EEF1FA;--mute:#98A2BD;--line:#1F2A4A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#070B16;--surf:#111A33;--ink:#EEF1FA;--mute:#98A2BD;--line:#1F2A4A;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:60}
+.surf{background:var(--surf);border:1px solid var(--line)}
+.mute{color:var(--mute)}
+.hero{background:radial-gradient(900px 480px at 85% 0%,rgba(10,124,165,.18),transparent 60%),radial-gradient(700px 400px at 0% 100%,rgba(25,195,166,.15),transparent 60%),var(--hero);color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--hero:#0F2A38}}:root[data-theme="dark"]{--hero:#0F2A38}
+.hero .text-white\/60,.hero .text-white\/70,.hero .text-white\/75{color:var(--mute)!important}
+header [style*="var(--acc)"],footer [style*="var(--acc)"],.dark-sec [style*="var(--acc)"],.dark-sec .eyebrow,header .nav a.act{color:#7FD3F2!important}
+.dark-sec{background:var(--navy);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;transition:.2s;cursor:pointer;border:0}
+.btn-p{background:var(--acc);color:#fff}.btn-p:hover{transform:translateY(-2px);box-shadow:0 10px 24px -8px var(--acc)}
+.btn-g{border:1px solid var(--ink);color:var(--ink);background:transparent}.btn-g:hover{background:rgba(11,42,60,.08)}
+.btn-o{border:1px solid var(--line);color:var(--ink);background:var(--surf)}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:20px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--acc);box-shadow:0 18px 40px -22px rgba(10,124,165,.5)}
+.chip{display:inline-block;padding:.3rem .75rem;border-radius:999px;font-size:.78rem;font-weight:600;background:rgba(10,124,165,.12);color:#075A7A}
+@media (prefers-color-scheme:dark){.chip{color:#075A7A}}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.page{display:none}.page.on{display:block;animation:f .45s ease}
+@keyframes f{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(18px);transition:.6s}.rv.in{opacity:1;transform:none}
+.nav a.act{color:var(--acc)}
+.bar{height:10px;border-radius:99px;background:linear-gradient(90deg,var(--acc),var(--acc2));animation:g 3s ease-in-out infinite alternate}
+@keyframes g{from{width:40%}to{width:92%}}
+details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-marker{display:none}
+details[open] .pl{transform:rotate(45deg)}
+.pl{transition:.2s;display:inline-block}
+input,textarea,select{background:var(--surf);border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:.8rem 1rem;width:100%;font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--acc);border-color:transparent}
+.hero{position:relative;overflow:hidden}.hero>div{position:relative;z-index:1}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);animation:bl 9s ease-in-out infinite alternate}
+.hero::before{width:380px;height:380px;background:rgba(10,124,165,.2);top:-100px;right:-60px}
+.hero::after{width:300px;height:300px;background:rgba(25,195,166,.18);bottom:-100px;left:-40px;animation-delay:-4s}
+@keyframes bl{to{transform:translate(-40px,30px) scale(1.15)}}
+.flt{animation:fl 5s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-12px)}}
+.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(10,124,165,.12);color:var(--acc);margin-bottom:.9rem;transition:.3s}
+.ico svg{width:23px;height:23px}.btn svg{width:20px;height:20px}
+.card:hover .ico{background:var(--acc);color:#fff;transform:rotate(-8deg) scale(1.1)}
+.dark-sec .ico{color:#7FD3F2;background:rgba(127,211,242,.12)}
+.btn-p{position:relative;overflow:hidden}.btn-p::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);animation:sh 3.5s infinite}@keyframes sh{40%,100%{transform:translateX(120%)}}
+.chip{transition:.2s}.chip:hover{transform:translateY(-3px)}
+.card.rv.in:hover{transform:translateY(-4px)}
+.card{position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgba(10,124,165,.16),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card::after{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,var(--acc),var(--acc2));transform:scaleX(0);transform-origin:left;transition:transform .45s}
+.card:hover::after{transform:scaleX(1)}
+.btn{transition:.2s;position:relative;overflow:hidden}.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.95)}
+.btn-o:hover{border-color:var(--acc);color:var(--acc)}
+.btn-p{animation:gl 2.6s ease-out infinite}@keyframes gl{0%{box-shadow:0 0 0 0 rgba(10,124,165,.45)}70%,100%{box-shadow:0 0 0 14px rgba(10,124,165,0)}}
+.rip{position:absolute;border-radius:50%;background:rgba(255,255,255,.5);transform:scale(0);animation:rp .6s ease-out;pointer-events:none}@keyframes rp{to{transform:scale(4);opacity:0}}
+#aw{position:relative}#appr .card{position:relative;z-index:1}
+#atrack,#afill{position:absolute;left:53px;width:4px;margin-left:-2px;border-radius:4px;z-index:0}
+#atrack{background:var(--line)}#afill{background:linear-gradient(var(--acc),var(--acc2));top:0;height:0;transition:height .15s linear}
+#appr .card.done{border-color:var(--acc)}#appr .card.done .ico{background:var(--acc);color:#fff}
+#sp{position:fixed;left:0;top:calc(env(safe-area-inset-top,0px) + 64px);height:3px;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));z-index:55;display:none}
+.wa{position:fixed;right:18px;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);z-index:70;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 25px -6px rgba(37,211,102,.7);transition:.2s}.wa:hover{transform:scale(1.1)}.wa svg{width:30px;height:30px}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;background:#25D366;z-index:-1;animation:pu 2s ease-out infinite}@keyframes pu{to{transform:scale(1.7);opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.social{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(127,211,242,.12);color:#7FD3F2;transition:.25s}
+.social svg{width:20px;height:20px}
+.social:hover{background:var(--acc);color:#fff;transform:translateY(-4px) rotate(-6deg)}
+</style>
+</head>
+<body>
+<header class="sticky top-0 z-50" style="top:env(safe-area-inset-top,0px);background:rgba(11,42,60,.96);backdrop-filter:blur(12px)">
+ <div class="max-w-7xl mx-auto px-5 h-16 flex items-center justify-between text-white">
+  <a href="#home" class="text-2xl font-extrabold tracking-tight">Sellorithm<span style="color:var(--acc)">.</span></a>
+  <nav class="nav hidden md:flex gap-8 text-sm font-semibold" id="nav">
+   <a href="#home">Home</a><a href="#categories">Categories</a><a href="#services">Services</a><a href="#approach">Approach</a><a href="#contact">Contact</a>
+  </nav>
+  <a href="#contact" class="btn btn-p hidden md:inline-flex">Book a Consultation</a>
+  <button id="mb" aria-label="Menu" class="md:hidden text-3xl leading-none">☰</button>
+ </div>
+ <div id="mm" class="hidden md:hidden px-5 pb-5 text-white flex-col gap-3 font-semibold" style="background:var(--navy)">
+  <a href="#home">Home</a><a href="#categories">Categories</a><a href="#services">Services</a><a href="#approach">Approach</a><a href="#contact" class="btn btn-p w-fit">Book a Consultation</a>
+ </div>
+</header>
+
+<div id="sp"></div>
+<main>
+<!-- HOME -->
+<section id="p-home" class="page">
+ <div class="hero">
+  <div class="max-w-7xl mx-auto px-5 py-20 md:py-28 grid md:grid-cols-2 gap-12 items-center">
+   <div>
+    <span class="eyebrow">Amazon Growth & Profitability Agency</span>
+    <h1 class="text-4xl md:text-6xl font-extrabold leading-[1.05] mt-4">Your Amazon Business Can Do More Than Just Generate Sales.</h1>
+    <p class="mt-6 text-lg text-white/75">We help brands build, manage and scale their Amazon businesses with strategies focused on sales growth, advertising efficiency and overall profitability.</p>
+    <p class="mt-3 text-white/60">From launching new products to optimizing established businesses, we bring together marketplace expertise, data-driven decisions and hands-on execution.</p>
+    <div class="mt-8 flex flex-wrap gap-3"><a href="#services" class="btn btn-p">Explore Our Services →</a><a href="#contact" class="btn btn-g">Let’s Discuss Your Business</a></div>
+   </div>
+   <div class="relative">
+    <div class="flt rounded-3xl p-6 border border-white/10" style="background:rgba(255,255,255,.75);backdrop-filter:blur(8px)">
+     <p class="text-sm text-white/60 font-semibold">Profitable growth, not just revenue</p>
+     <div class="mt-6 space-y-5">
+      <div><div class="flex justify-between text-sm mb-2"><span>Sales Growth</span><span style="color:var(--acc2)">▲</span></div><div class="bar"></div></div>
+      <div><div class="flex justify-between text-sm mb-2"><span>Advertising Efficiency</span><span style="color:var(--acc2)">▲</span></div><div class="bar" style="animation-delay:.6s"></div></div>
+      <div><div class="flex justify-between text-sm mb-2"><span>Product Margins</span><span style="color:var(--acc2)">▲</span></div><div class="bar" style="animation-delay:1.2s"></div></div>
+     </div>
+     <p class="mt-6 text-lg font-bold">We don’t just manage Amazon accounts. We build profitable Amazon businesses.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+
+ <div class="max-w-7xl mx-auto px-5 py-20">
+  <div class="max-w-3xl rv"><span class="eyebrow">Our Biggest Differentiator</span>
+   <h2 class="text-3xl md:text-5xl font-extrabold mt-3">Sales Growth Is Important. Profitable Growth Is What Matters.</h2>
+   <p class="mute mt-5">Increasing sales doesn’t always mean increasing profits. High advertising costs, poor product margins, unnecessary spending and inefficient marketplace operations can limit your actual business growth. Unlike approaches that focus only on revenue, we look at the bigger picture.</p></div>
+  <div id="pillars" class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 mt-10"></div>
+  <a href="#approach" class="btn btn-p mt-8">Discover Our Approach</a>
+ </div>
+
+ <div class="dark-sec py-20"><div class="max-w-7xl mx-auto px-5">
+  <span class="eyebrow">Problem → Solution</span>
+  <h2 class="text-3xl md:text-5xl font-extrabold mt-3 max-w-3xl">Are You Facing These Amazon Challenges?</h2>
+  <div id="problems" class="grid md:grid-cols-2 gap-5 mt-10"></div>
+ </div></div>
+
+ <div class="max-w-7xl mx-auto px-5 py-20">
+  <span class="eyebrow">Our Amazon Services</span>
+  <h2 class="text-3xl md:text-5xl font-extrabold mt-3 max-w-3xl">Everything Your Amazon Business Needs Under One Roof.</h2>
+  <p class="mute mt-4 max-w-2xl">End-to-end Amazon marketplace management, covering the important areas that contribute to business growth.</p>
+  <div id="svcChips" class="flex flex-wrap gap-3 mt-8"></div>
+  <a href="#services" class="btn btn-p mt-8">Explore All Amazon Services</a>
+ </div>
+
+ <div class="max-w-7xl mx-auto px-5 pb-20">
+  <span class="eyebrow">Our Category Experience</span>
+  <h2 class="text-3xl md:text-5xl font-extrabold mt-3 max-w-3xl">We Understand Your Category. We Understand Your Challenges.</h2>
+  <div id="catChips" class="flex flex-wrap gap-3 mt-8"></div>
+  <a href="#categories" class="btn btn-p mt-8">Explore Our Category Expertise</a>
+ </div>
+
+ <div class="dark-sec py-20"><div class="max-w-7xl mx-auto px-5">
+  <span class="eyebrow">How We Work</span>
+  <h2 class="text-3xl md:text-5xl font-extrabold mt-3">A Structured Approach to Building Profitable Growth.</h2>
+  <div id="steps" class="grid md:grid-cols-3 gap-5 mt-10"></div>
+  <div class="mt-14 text-center rv"><h2 class="text-3xl md:text-4xl font-extrabold">Ready to Build a More Profitable Amazon Business?</h2><p class="text-white/70 mt-4 max-w-2xl mx-auto">Whether you’re launching a new brand, struggling with advertising costs or looking to scale an established business, let’s understand your challenges and identify the right growth opportunities.</p><a href="#contact" class="btn btn-p mt-6">Let’s Talk About Your Business</a></div>
+ </div></div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="p-categories" class="page">
+ <div class="hero"><div class="max-w-7xl mx-auto px-5 py-20">
+  <span class="eyebrow">Our Category Experience</span>
+  <h1 class="text-4xl md:text-6xl font-extrabold mt-3 max-w-4xl">Different Categories. Different Challenges. One Focus — Profitable Growth.</h1>
+  <p class="mt-6 text-white/70 max-w-3xl">Every Amazon category has unique customer behaviour, competition, product requirements and advertising challenges. We build category-specific strategies instead of applying the same approach to every business.</p>
+ </div></div>
+ <div class="max-w-7xl mx-auto px-5 py-16">
+  <div id="catGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  <div class="mt-16"><span class="eyebrow">Our Approach to Every Category</span><h2 class="text-3xl md:text-4xl font-extrabold mt-3">We Don’t Apply the Same Strategy to Every Business.</h2><p class="mute mt-3 max-w-3xl">Every brand has a different starting point, product portfolio, competitive environment and business objective. Our process begins with understanding the business before building a strategy.</p><div id="catSteps" class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 mt-8"></div></div>
+  <div class="mt-16 rounded-3xl p-8 md:p-12 text-center dark-sec"><h2 class="text-3xl md:text-4xl font-extrabold">Is Your Amazon Business Facing Similar Challenges?</h2><p class="text-white/70 mt-4 max-w-3xl mx-auto">Every category has different requirements, and every business needs a strategy that fits its products, market and financial goals. Let’s understand your current challenges and identify how we can help your Amazon business move forward.</p><a href="#contact" class="btn btn-p mt-6">Get a Growth Strategy for Your Business</a></div>
+  <p class="text-xs mute mt-8">ACOS figures are historical project performance, not guaranteed future results, and are an advertising metric, not net profit.</p>
+ </div>
+</section>
+
+<!-- SERVICES -->
+<section id="p-services" class="page">
+ <div class="hero"><div class="max-w-7xl mx-auto px-5 py-20">
+  <span class="eyebrow">Our Amazon Services</span>
+  <h1 class="text-4xl md:text-6xl font-extrabold mt-3 max-w-4xl">Complete Amazon Management. One Focus — Your Business Growth.</h1>
+  <p class="mt-6 text-white/70 max-w-3xl">From catalog management and product visibility to advertising, inventory and account health, every area plays a role in performance. Our end-to-end services help brands operate efficiently, grow sales and improve profitability. Beyond Amazon, we also deliver digital marketing, web development and ecommerce development.</p>
+ </div></div>
+ <div class="max-w-7xl mx-auto px-5 py-16">
+  <div id="svcJump" class="flex flex-wrap gap-3 mb-8"></div>
+  <div id="svcGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  <p class="text-sm mute mt-8 max-w-3xl"><b>Important:</b> Account reinstatement, policy appeals, listing approvals and other marketplace outcomes remain subject to Amazon’s policies, documentation and final decisions.</p>
+  <div id="dsvc" class="mt-24"></div>
+ </div>
+</section>
+
+<!-- APPROACH -->
+<section id="p-approach" class="page">
+ <div class="hero"><div class="max-w-7xl mx-auto px-5 py-20">
+  <span class="eyebrow">Our Approach</span>
+  <h1 class="text-4xl md:text-6xl font-extrabold mt-3 max-w-4xl">We Don’t Believe in One-Size-Fits-All Amazon Management.</h1>
+  <p class="mt-6 text-white/70 max-w-3xl">Every business has different products, margins, competition and growth objectives. That’s why we start by understanding the business before recommending services or strategies.</p>
+ </div></div>
+ <div class="max-w-5xl mx-auto px-5 py-16"><div id="aw"><div id="atrack"></div><div id="afill"></div><div id="appr" class="space-y-5"></div></div></div>
+</section>
+
+<!-- CONTACT -->
+<section id="p-contact" class="page">
+ <div class="hero"><div class="max-w-7xl mx-auto px-5 py-20 text-center">
+  <span class="eyebrow">Book a Consultation | Get in Touch</span>
+  <h1 class="text-4xl md:text-6xl font-extrabold mt-3">Let’s Solve Your Amazon Business Challenges.</h1>
+  <p class="mt-6 text-white/70 max-w-3xl mx-auto">Whether you’re starting from scratch, struggling with high advertising costs, facing stagnant sales or looking to improve profitability, we’re ready to understand your business.</p>
+ </div></div>
+ <div class="max-w-3xl mx-auto px-5 py-16">
+  <p class="mute mb-6">Tell us about your products, your challenges and your goals. We’ll work towards identifying the right approach for your Amazon business.</p>
+  <a data-wa target="_blank" rel="noopener" class="btn btn-p mb-6" style="background:#25D366;color:#fff"> Chat on WhatsApp</a>
+ <!-- <form id="cf" class="card p-6 md:p-8 space-y-4" style="transform:none">
+   <div class="grid sm:grid-cols-2 gap-4"><input required placeholder="Your name" aria-label="Name"><input required type="email" placeholder="Email" aria-label="Email"></div>
+   <div class="grid sm:grid-cols-2 gap-4"><input placeholder="Brand / store name" aria-label="Brand"><input placeholder="Phone (optional)" aria-label="Phone"></div>
+   <select aria-label="Service interested in"><option value="">Service interested in</option><option>Amazon Services</option><option>Digital Marketing</option><option>Web Development</option><option>Ecommerce Development</option><option>Not sure yet</option></select>
+   <textarea rows="5" placeholder="Tell us about your products, challenges and goals" aria-label="Message"></textarea>
+   <button class="btn btn-p" type="submit">Book a Consultation</button>
+   <p id="ok" class="hidden font-semibold" style="color:var(--acc2)">Thank you! We’ve received your enquiry and will be in touch soon.</p>
+  </form>-->
+
+  <form id="cf" class="card p-6 md:p-8 space-y-4" style="transform:none">
+ <!-- email settings (hidden) -->
+ <input type="hidden" name="_subject" value="New enquiry from Sellorithm website">
+ <input type="hidden" name="_template" value="table">
+ <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+ <div class="grid sm:grid-cols-2 gap-4">
+  <input name="name" required placeholder="Your name" aria-label="Name">
+  <input name="email" required type="email" placeholder="Email" aria-label="Email">
+ </div>
+ <div class="grid sm:grid-cols-2 gap-4">
+  <input name="brand" placeholder="Brand / store name" aria-label="Brand">
+  <input name="phone" placeholder="Phone (optional)" aria-label="Phone">
+ </div>
+ <select name="service" aria-label="Service interested in">
+  <option value=""> Service interested in</option>
+  <option> Amazon Services</option>
+  <option> Digital Marketing</option>
+  <option> Web Development</option>
+  <option> Ecommerce Development</option>
+  <option> Not sure yet</option>
+ </select>
+ <textarea name="message" rows="5" placeholder="Tell us about your products, challenges and goals" aria-label="Message"></textarea>
+ <button class="btn btn-p" type="submit">Book a Consultation</button>
+ <p id="ok" class="hidden font-semibold" style="color:var(--acc2)"></p>
+</form>
+  <p class="text-center font-bold mt-12 text-xl">Your Business Goals. Our Marketplace Expertise. One Shared Focus — Profitable Growth.</p>
+ </div>
+</section>
+</main>
+
+<footer class="dark-sec">
+ <div class="max-w-7xl mx-auto px-5 py-12 grid md:grid-cols-3 gap-8 text-sm">
+  <div><div class="text-2xl font-extrabold">Sellorithm<span style="color:var(--acc)">.</span></div><p class="text-white/60 mt-3">Grow Revenue. Protect Margins. Scale Smarter.</p></div>
+  <div class="flex flex-col gap-2 text-white/70"><a href="#home">Home</a><a href="#categories">Category Experience</a><a href="#services">Amazon Services</a><a href="#approach">Our Approach</a></div>
+  <!--<div class="text-white/70"><a href="#contact" class="btn btn-p">Let’s Talk About Your Business</a></div>-->
+  <div class="text-white/70">
+  <a href="#contact" class="btn btn-p">Let’s Talk About Your Business</a>
+
+  <p class="text-white/60 mt-6 mb-3 font-semibold">Follow us</p>
+  <div class="flex flex-wrap gap-3">
+
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/share/1ADURzHmJM/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook" class="social">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.5-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.5V4.4C16.3 4.3 15.4 4.2 14.4 4.2c-2.3 0-3.9 1.4-3.9 4v2.3H8v3h2.5V21z"/></svg>
+    </a>
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/sellorithm" target="_blank" rel="noopener" aria-label="Instagram" class="social">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+    </a>
+
+    <!-- LinkedIn -->
+    <a href="https://linkedin.com/company/YOUR_PAGE" target="_blank" rel="noopener" aria-label="LinkedIn" class="social">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.9 8.9H4V20h2.9zM5.4 4a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zM20 20v-6.1c0-3-1.6-4.4-3.8-4.4-1.7 0-2.5.9-2.9 1.6V8.9h-2.9V20h2.9v-6c0-1.6.8-2.5 2.1-2.5s1.9.9 1.9 2.5V20z"/></svg>
+    </a>
+
+    <!-- X (Twitter) -->
+    <a href="https://x.com/YOUR_HANDLE" target="_blank" rel="noopener" aria-label="X (Twitter)" class="social">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3l-6.6 7.6L22 21h-6.1l-4.8-6.2L5.6 21h-3l7-8.1L2 3h6.2l4.3 5.7zm-1 16.2h1.7L7.3 4.7H5.5z"/></svg>
+    </a>
+
+    <!-- YouTube 
+    <a href="https://youtube.com/@YOUR_CHANNEL" target="_blank" rel="noopener" aria-label="YouTube" class="social">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 002.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 001.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 001.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg>
+    </a>-->
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/+917887531525" target="_blank" rel="noopener" aria-label="WhatsApp" class="social">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1a11 11 0 01-5.2-4.2c-.4-.6-1.3-1.7-1.3-3.1s.7-2 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg>
+    </a>
+
+  </div>
+</div>
+ </div>
+ <div class="text-center text-xs text-white/40 pb-8">© 2026 Sellorithm. All rights reserved.</div>
+</footer>
+<a data-wa class="wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
+<script>
+const $=s=>document.querySelector(s);
+const pillars=[["Sales Growth","Build a strategy to increase product visibility, conversions and sales."],["Advertising Efficiency","Reduce unnecessary ad spending and improve campaign performance."],["Profitability Management","Understand product margins, costs and contribution towards profitability."],["Organic Growth","Improve keyword visibility and reduce overdependence on paid advertising."],["Business Performance","Make informed decisions using product-level data and analysis."]];
+const problems=[["Sales Are Not Growing","Your products are listed, but sales are stagnant or inconsistent.","We analyze product performance, market demand, competitor positioning, listing quality and advertising strategy to identify growth opportunities."],["High ACOS & Uncontrolled Ad Spend","Your advertising budget is increasing, but campaigns are not generating efficient returns.","We restructure campaigns, analyze search terms, optimize bids, manage negative keywords and improve budget allocation."],["Sales Are Growing, But Profits Are Not","Revenue looks healthy, but advertising costs and marketplace expenses are affecting your margins.","We focus on product-level profitability, pricing, advertising efficiency and cost analysis for more informed decisions."],["Low Organic Ranking & Visibility","Your products are not appearing consistently for relevant customer searches.","We work on keyword research, listing SEO, indexing, content optimization and organic visibility strategies."],["Clicks But No Conversions","Customers visit your listings but are not placing orders.","We identify conversion barriers and improve images, titles, bullet points, A+ Content, pricing and presentation."],["Starting a New Amazon Business","You have products ready to sell but need guidance on how to start.","We help with seller account setup, catalog creation, listings, launch strategy, advertising and operations."],["Account Health & Operational Problems","Account warnings, listing suppression, stranded inventory and FBA issues are affecting operations.","We provide account monitoring, issue-resolution support, inventory management and operational assistance."],["Multiple Products, No Clear Strategy","You have several SKUs, but don’t know where to invest your ad budget or which products to prioritize.","We analyze SKU-level performance, identify growth opportunities and develop product-wise strategies."]];
+const services=[["Amazon Account Management","Struggling to Manage Your Amazon Business Operations?",["Account performance monitoring","Seller Central management","Listing & catalog issue coordination","Account health monitoring","Case management and support","Business performance reporting"]],["Product Listing & Optimization","Are Your Listings Getting Impressions But Not Enough Orders?",["Title optimization","Bullet points & descriptions","Keyword research","Backend search terms","Attributes & catalog optimization","Competitor analysis"]],["Amazon PPC Management","Spending More on Advertising Without Efficient Results?",["Sponsored Products & Brands","Sponsored Display, where eligible","Automatic & manual targeting","Keyword and ASIN targeting","Search term analysis","Bid & budget optimization","ACOS and TACOS monitoring"]],["Amazon SEO","Your Customers Are Searching, But Your Products Are Not Showing Up?",["Keyword research","Search term mapping","Listing SEO","Indexing analysis","Competitor keyword research","Organic ranking monitoring"]],["A+ Content & Brand Store","Your Product Deserves Better Presentation.",["A+ Content creation","Premium A+, where eligible","Brand Store development","Brand storytelling","Product comparison modules","Mobile-friendly content planning"]],["Product Images & Creative Design","Are Your Images Failing to Communicate Your Product’s Value?",["Main & secondary images","Product infographics","Lifestyle images","Dimension graphics","Feature highlights","A+ Content visuals"]],["FBA & Inventory Management","Stockouts, Excess Inventory or FBA Challenges?",["FBA shipment planning support","Inventory monitoring","Restock planning","Stranded inventory monitoring","Removal order tracking","FC issue coordination"]],["Account Health & Policy Support","Facing Listing Suppression, Policy Issues or Account Warnings?",["Account health monitoring","Listing suppression support","Policy compliance coordination","Case creation & follow-up","Appeal & documentation support","Product compliance coordination"]],["Sales & Profitability Analysis","Generating Sales But Don’t Know How Much You’re Actually Making?",["Product-level performance analysis","Ad expenditure analysis","ACOS and TACOS monitoring","Pricing & margin review","SKU-level tracking","Sales & advertising reports","Growth opportunity identification"]]];
+const cats=[["Apparel & Fashion","Struggling to Scale Your Fashion Brand on Amazon?","Apparel is highly competitive: variations, seasonal demand, pricing and preferences all influence performance.",["Multiple sizes and colours with inconsistent sales","Poor variation structure and catalog management","High ad costs and low organic visibility for fashion keywords"],["Catalog & Variation Management","Amazon SEO & Listing Optimization","PPC & Advertising Management","Conversion & Profitability"],"16% ACOS","an apparel brand, approx. 20-month project journey"],
+["Home & Electronics","Getting Clicks but Not Enough Orders?","Technical specifications, competing brands, price comparisons and detailed customer research shape these purchases.",["Products struggling to gain initial traction","Poor positioning against established competitors","Incomplete technical product information"],["Product & Catalog Management","Listing SEO","PPC Strategy","Profitability Management"],"20% ACOS","a home & electronics business, approx. 5-month project journey"],
+["Home Improvement","Your Products Have Demand, But Are They Reaching the Right Customers?","Customers search by product type, dimensions, applications and materials, so accurate information and targeting are essential.",["Products not appearing for relevant search terms","Poorly structured technical listings","Ad spend on irrelevant searches"],["Technical Catalog Optimization","Keyword & Listing Strategy","Advertising Management","Conversion & Profitability"],"20% ACOS","a home improvement business, approx. 18-month project journey"],
+["Food & Grocery","Good Product, But Struggling to Build Brand Visibility?","Customers weigh quality, ingredients, packaging, pricing, trust and convenience before purchasing.",["New brands struggling for marketplace visibility","Poor product differentiation","Incomplete ingredient and product information"],["Brand & Catalog Development","Listing SEO","Creative & Brand Content","Advertising & Growth"]],
+["Automotive & Accessories","Wrong Fitment Information, Low Visibility or High Returns?","Automotive products need accurate compatibility, vehicle applications, part numbers and technical specifications.",["Incorrect or incomplete compatibility information","Complex catalogs and part numbers","Returns caused by inaccurate information"],["Fitment & Catalog Management","Listing Optimization","Advertising","Conversion & Performance"]],
+["Home & Furniture","Getting Views but Struggling to Convert Them Into Orders?","Presentation, dimensions, design, materials and customer confidence drive these sales.",["Images not communicating value","Customers unable to understand dimensions or usage","Ad costs affecting product margins"],["Product Positioning","Visual Content","SEO & Listing Optimization","PPC & Profitability"]],
+["Beauty & Personal Care","Finding It Difficult to Stand Out in a Competitive Beauty Market?","Beauty brands need strong differentiation, customer trust and consistent brand presentation.",["High competition across similar products","Weak brand positioning","Benefits not communicated clearly"],["Product Positioning","Listing & SEO","Brand Content","PPC & Performance"]],
+["Sports & Fitness","Great Products, But Struggling to Reach the Right Fitness Audience?","Customers look for functionality, specifications, durability, benefits and suitability.",["Difficulty targeting the right customer searches","Weak product positioning","Seasonal changes in demand"],["Product Catalog","Listing & SEO","Visual Content","Advertising"]],
+["Toys & Baby Products","Is Your Product Information Building Enough Customer Confidence?","Parents consider age suitability, materials, dimensions, functionality and safety-related information.",["Incomplete product specifications","Unclear age suitability and applications","Ad spend without clear product prioritization"],["Catalog & Product Information","Listing SEO","Visual Content","Advertising & Growth"]],
+["Tools & Industrial","Are Your Technical Products Reaching Customers Searching for Them?","Tools and industrial products require technical specifications, dimensions, materials and application-based information.",["Technical information missing from listings","Products not appearing for specific search terms","Difficulty organizing large catalogs"],["Technical Catalog Management","Listing & Keyword Strategy","PPC Management","Business Performance"]],
+["Kitchen & Dining","Your Kitchen Products Deserve Better Visibility and Presentation.","From everyday essentials to premium cookware and serveware, customer needs vary widely.",["Products struggling to stand out","Poor communication of dimensions and materials","Difficulty managing sizes and pack variations"],["Catalog & Product Positioning","Listing SEO","Creative & A+ Content","Advertising & Profitability"]]];
+const steps=[["Understand Your Business","Your products, objectives, current performance, margins and marketplace challenges."],["Identify Growth Opportunities","We analyze your catalog, competitors, advertising, keywords and product-level performance."],["Build the Right Strategy","A customized action plan based on your category, business stage and profitability goals."],["Execute & Manage","We implement across listings, SEO, PPC, catalog management and marketplace operations."],["Monitor & Optimize","Continuous performance review and data-based improvements."],["Scale Strategically","Sustainable growth, efficient advertising and stronger business performance."]];
+const appr=[["Business Audit","Understand your current account, catalog, products, sales, advertising and operational challenges."],["Opportunity Identification","Identify areas where your business is losing opportunities, spending unnecessarily or underperforming."],["Customized Growth Strategy","Build a practical action plan based on your category, product economics and business objectives."],["Implementation","Execute the agreed strategy across Amazon listings, SEO, PPC, account operations and content."],["Performance Monitoring","Track sales, ACOS, TACOS, conversion rates, advertising expenditure and product-level contribution."],["Continuous Optimization","Review performance, identify gaps and refine the strategy as the business evolves."]];
+const P={code:'<path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>',cart:'<circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M2 3h3l3 12h11l2-8H6"/>',chart:'<path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/>',target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',coins:'<circle cx="12" cy="12" r="9"/><path d="M9 8h6M9 12h6M9 8c4 0 4 5 0 5l4 4"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',pulse:'<path d="M3 12h4l3-8 4 16 3-8h4"/>',mega:'<path d="m3 11 18-6v14L3 13z"/><path d="M7 13v5a2 2 0 0 0 4 0v-3"/>',file:'<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/>',image:'<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/>',box:'<path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/>',shield:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',store:'<path d="M3 9l1-5h16l1 5"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/>',rocket:'<path d="M5 15c-1 1-2 4-2 6 2 0 5-1 6-2M9 15l-3-3c1-4 5-8 13-9 0 8-5 12-9 13z"/><circle cx="15" cy="9" r="1.5"/>'};
+const ic=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+P[k]+'</svg>';
+const PI=['chart','target','coins','search','pulse'],SVI=['user','file','mega','search','store','image','box','shield','chart'],CI=['user','pulse','box','store','target','store','user','pulse','box','shield','store'],STI=['file','search','target','rocket','pulse','chart'];
+const WA='917887531525';
+const WAI='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.5 1.9.8 2.7.9 3.6.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/><path fill-rule="evenodd" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>';
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent('Hi Sellorithm, I’d like to discuss my Amazon business.');a.insertAdjacentHTML('afterbegin',WAI)});
+const n=i=>String(i+1).padStart(2,'0');
+const DET=[
+[['High advertising costs and inconsistent campaign performance','Low organic visibility for important fashion keywords','Seasonal inventory and demand fluctuations','Strong competition and pricing pressure'],[['Structure parent-child listings for sizes, colours and styles.','Improve catalog organization and variation relationships.','Identify and resolve listing content gaps.','Maintain consistent product information.'],['Research category-specific and long-tail keywords.','Optimize titles, bullet points and product descriptions.','Improve indexing and search relevance.','Build content that communicates product features and benefits.'],['Create structured campaigns for individual products and variations.','Analyze search terms and identify irrelevant traffic.','Optimize bids, budgets and placements.','Identify high-performing keywords and products.'],['Improve product images and A+ Content.','Monitor product-wise advertising performance.','Identify low-converting and high-spending products.','Consider product margins when making advertising decisions.']],'We have supported an apparel brand from initial Amazon onboarding to a stronger and more established marketplace presence. The project involved continuous catalog development, listing optimization, PPC management and performance improvement over approximately 20 months.'],
+[['High advertising costs without efficient conversions','Low organic visibility','Difficulty identifying profitable products'],[['Organize product catalogs and relevant variations.','Improve technical attributes and specifications.','Identify catalog gaps and product positioning opportunities.'],['Research relevant product and technical keywords.','Optimize titles, bullet points and descriptions.','Highlight product specifications and differentiators.'],['Develop product-specific advertising campaigns.','Target relevant keywords and competing products.','Analyze search terms and conversion performance.','Optimize bids and budgets based on results.'],['Monitor product-wise advertising expenditure.','Evaluate pricing and competitor positioning.','Identify high-potential products.','Improve advertising efficiency while considering margins.']],'We have worked on building a home and electronics business from its initial Amazon launch to a more established marketplace presence through catalog development, listing optimization and structured advertising. The project recorded a significant growth journey within approximately 5 months.'],
+[['Difficulty communicating product applications','High competition across similar products','Low conversion due to incomplete product information'],[['Improve product attributes and technical specifications.','Structure product catalogs based on applications.','Organize variations wherever applicable.'],['Research technical and application-based keywords.','Optimize titles and bullet points.','Highlight dimensions, materials and product functionality.'],['Build campaigns around high-intent search terms.','Target relevant competing products.','Analyze search terms and eliminate unnecessary spend.','Optimize bids and advertising budgets.'],['Develop product infographics and technical images.','Communicate product specifications clearly.','Monitor product-wise sales and advertising costs.','Review product margins and pricing opportunities.']],'We have experience building a home improvement business from its initial marketplace presence through structured catalog development, listing optimization and advertising management over approximately 18 months.'],
+[['Low keyword indexing','Difficulty building brand recognition','Advertising without a clear product strategy'],[['Structure product catalogs and pack-size variations.','Develop consistent brand positioning.','Improve product differentiation.'],['Research product-specific search keywords.','Optimize product titles and descriptions.','Communicate ingredients, specifications and product information.'],['Develop professional listing images.','Create A+ Content and brand storytelling.','Highlight product packaging and key differentiators.'],['Build product-specific campaigns.','Monitor keyword and product performance.','Identify opportunities for product portfolio expansion.','Optimize advertising efficiency and spending.']],''],
+[['Low visibility for vehicle-specific searches','Customer confusion regarding product fitment','Irrelevant advertising traffic'],[['Organize vehicle compatibility information.','Structure make, model and year details.','Manage product identifiers and part numbers.','Improve catalog accuracy.'],['Research vehicle-specific keywords.','Optimize product titles and technical specifications.','Communicate fitment details clearly.'],['Target relevant vehicle and product search terms.','Develop product-specific campaigns.','Analyze search term relevance and campaign performance.'],['Create fitment charts and technical graphics.','Improve product information to reduce confusion.','Monitor product performance and returns.','Optimize advertising expenditure.']],''],
+[['Poor differentiation from similar products','Low conversion despite advertising traffic','Weak listing content and A+ Content'],[['Highlight product functionality and differentiators.','Organize sizes, colours and design variations.','Improve product information.'],['Develop professional product images.','Create lifestyle and dimension infographics.','Build A+ Content and brand storytelling.'],['Research relevant category keywords.','Improve product titles and bullet points.','Optimize product descriptions and attributes.'],['Create product-focused advertising campaigns.','Analyze keyword and conversion performance.','Optimize advertising expenditure.','Monitor product-level profitability.']],''],
+[['Low organic keyword visibility','Advertising spend without consistent performance','Difficulty building repeat customer demand'],[['Identify product differentiators.','Organize product catalogs and variations.','Develop clear customer-focused messaging.'],['Research relevant category keywords.','Optimize titles, bullet points and descriptions.','Improve product information and discoverability.'],['Create professional product images.','Develop A+ Content and brand storytelling.','Maintain consistent product presentation.'],['Develop keyword and product targeting strategies.','Monitor campaign performance.','Optimize bids and budgets.','Evaluate advertising efficiency against product margins.']],''],
+[['Low organic discoverability','Poor product presentation','Inconsistent advertising performance'],[['Organize product types and variations.','Highlight specifications and functional benefits.','Improve product differentiation.'],['Research activity-based and product-specific keywords.','Optimize titles, bullet points and descriptions.','Improve organic search visibility.'],['Develop product demonstration images.','Create usage-based infographics.','Highlight dimensions and functionality.'],['Build product-specific PPC campaigns.','Monitor keyword and conversion performance.','Optimize bids, budgets and advertising efficiency.']],''],
+[['Poor product differentiation','Low organic visibility','Seasonal demand fluctuations'],[['Organize product catalogs and variations.','Improve attributes and specifications.','Communicate relevant age suitability and product information accurately.'],['Research relevant customer search terms.','Optimize product titles and bullet points.','Improve product discoverability.'],['Develop informative product images.','Highlight dimensions, included accessories and functionality.','Build A+ Content.'],['Create product-specific campaigns.','Monitor seasonal demand.','Optimize advertising budgets and product performance.']],''],
+[['Poor product differentiation','Low conversion due to incomplete specifications','Irrelevant advertising traffic'],[['Organize products by type and application.','Improve technical attributes and specifications.','Structure product variations.'],['Research technical and application-based keywords.','Optimize product titles and descriptions.','Highlight specifications and functionality.'],['Target relevant technical search terms.','Develop product-specific campaigns.','Analyze search term relevance and conversion.'],['Monitor product-level advertising efficiency.','Identify high-potential products.','Review pricing and profitability opportunities.']],''],
+[['Weak product images','Low keyword visibility','Advertising costs affecting profitability'],[['Organize products by type and usage.','Manage size, colour and pack variations.','Highlight product materials and features.'],['Research relevant category keywords.','Optimize titles, bullet points and descriptions.','Improve organic visibility.'],['Create product images and infographics.','Highlight dimensions, features and usage.','Develop A+ Content to strengthen product presentation.'],['Develop product-specific PPC campaigns.','Analyze keyword and search term performance.','Optimize bids and budgets.','Monitor advertising expenditure and product margins.']],'']];
+const det=i=>{const [c,h,x]=DET[i];return `<details class="mt-4 rounded-xl p-3" style="background:rgba(10,124,165,.07)"><summary class="font-bold text-sm" style="color:var(--acc)"><span class="pl">+</span> Full details</summary><p class="text-xs font-bold mt-3" style="color:var(--bad)">MORE CHALLENGES</p><ul class="text-sm mt-1 space-y-1">${c.map(t=>`<li>• ${t}</li>`).join('')}</ul>${h.map((b,k)=>`<p class="text-sm font-bold mt-3">${cats[i][4][k]}</p><ul class="text-sm mute mt-1 space-y-1">${b.map(t=>`<li><span style="color:var(--acc2)">✓</span> ${t}</li>`).join('')}</ul>`).join('')}${x?`<p class="text-xs font-bold mt-4" style="color:var(--acc)">OUR EXPERIENCE</p><p class="text-sm mute mt-1">${x}</p>`:''}</details>`};
+const CS=[['Understand','We study your products, category, competition and current marketplace performance.'],['Strategize','We develop a customized growth plan based on your business objectives and profitability requirements.'],['Execute','We work across catalog management, listing optimization, advertising and marketplace operations.'],['Optimize','We continuously monitor performance and identify opportunities for improvement.'],['Scale','We focus on sustainable sales growth, better advertising efficiency and stronger business performance.']];
+$('#catSteps').innerHTML=CS.map((s,i)=>`<div class="card p-5 rv"><div class="ico">${ic(STI[i])}</div><div class="eyebrow">${n(i)}</div><h3 class="font-bold text-lg mt-1">${s[0]}</h3><p class="mute text-sm mt-2">${s[1]}</p></div>`).join('');
+$('#pillars').innerHTML=pillars.map((p,i)=>`<div class="card p-5 rv"><div class="ico">${ic(PI[i])}</div><div class="eyebrow">${n(i)}</div><h3 class="font-bold text-lg mt-2">${p[0]}</h3><p class="mute text-sm mt-2">${p[1]}</p></div>`).join('');
+$('#problems').innerHTML=problems.map(p=>`<div class="rounded-2xl p-6 rv" style="background:var(--navy2);border:1px solid rgba(255,255,255,.08)"><h3 class="text-xl font-bold">${p[0]}</h3><p class="mt-2 text-sm" style="color:#FF8A99">✕ ${p[1]}</p><p class="mt-3 text-sm text-white/80"><b style="color:var(--acc2)">✓ Our Solution:</b> ${p[2]}</p></div>`).join('');
+$('#svcChips').innerHTML=services.map(s=>`<a href="#services" class="chip" style="font-size:.9rem;padding:.55rem 1rem">${s[0]}</a>`).join('')+['Digital Marketing','Web Development','Ecommerce Development'].map(t=>`<a href="#services" class="chip" style="font-size:.9rem;padding:.55rem 1rem">${t}</a>`).join('')+['Catalog & Variation Management','Brand Growth & Launch Strategy'].map(t=>`<span class="chip" style="font-size:.9rem;padding:.55rem 1rem">${t}</span>`).join('');
+$('#catChips').innerHTML=cats.map(c=>`<a href="#categories" class="chip" style="font-size:.9rem;padding:.55rem 1rem">${c[0]}</a>`).join('');
+$('#steps').innerHTML=steps.map((s,i)=>`<div class="rounded-2xl p-6 rv" style="background:var(--navy2);border:1px solid rgba(255,255,255,.08)"><div class="flex items-center justify-between"><div class="text-4xl font-extrabold" style="color:var(--acc)">${n(i)}</div><div class="ico" style="margin:0">${ic(STI[i])}</div></div><h3 class="font-bold text-lg mt-2">${s[0]}</h3><p class="text-sm text-white/70 mt-2">${s[1]}</p></div>`).join('');
+$('#catGrid').innerHTML=cats.map((c,i)=>`<article id="cat-${i}" class="card p-6 rv flex flex-col"><div class="ico">${ic(CI[i])}</div><div class="eyebrow">${n(i)}</div><h2 class="text-xl font-extrabold mt-1">${c[0]}</h2><h3 class="font-semibold mt-3">${c[1]}</h3><p class="mute text-sm mt-2">${c[2]}</p>
+<p class="text-xs font-bold mt-4" style="color:var(--bad)">COMMON CHALLENGES</p><ul class="text-sm mt-2 space-y-1">${c[3].map(x=>`<li>• ${x}</li>`).join('')}</ul>
+<p class="text-xs font-bold mt-4" style="color:var(--acc2)">HOW WE HELP</p><div class="flex flex-wrap gap-2 mt-2">${c[4].map(x=>`<span class="chip">${x}</span>`).join('')}</div>${det(i)}
+${c[5]?`<div class="mt-5 rounded-xl p-4" style="background:rgba(25,195,166,.1)"><div class="text-2xl font-extrabold" style="color:var(--acc2)">${c[5]}</div><p class="text-xs mute mt-1">Advertising performance highlight · ${c[6]}. Historical project performance. Not a guaranteed future result.</p></div>`:''}
+<a href="#contact" class="btn btn-o mt-auto self-start" style="margin-top:1.25rem">Get a Growth Strategy →</a></article>`).join('');
+$('#svcGrid').innerHTML=services.map((s,i)=>`<article class="card p-6 rv"><div class="ico">${ic(SVI[i])}</div><div class="eyebrow">${n(i)}</div><h2 class="text-xl font-extrabold mt-1">${s[0]}</h2><h3 class="font-semibold mt-3 text-sm">${s[1]}</h3><ul class="text-sm mute mt-3 space-y-1.5">${s[2].map(x=>`<li><span style="color:var(--acc2)">✓</span> ${x}</li>`).join('')}</ul></article>`).join('');
+$('#appr').innerHTML=appr.map((a,i)=>`<div class="card p-6 flex gap-5 rv items-center" style="transform:none"><div class="ico" style="flex:none;margin:0;width:56px;height:56px">${ic(STI[i])}</div><div class="text-4xl font-extrabold" style="color:var(--acc)">${n(i)}</div><div><h2 class="text-xl font-bold">${a[0]}</h2><p class="mute mt-1">${a[1]}</p></div></div>`).join('');
+
+const DS=[
+{id:'digital',ic:'mega',t:'Digital Marketing',q:'Is Your Brand Visible Beyond Amazon?',p:'Customers discover products on search engines, social platforms and messaging apps long before they reach a marketplace. We build performance-focused digital marketing that brings the right audience to your brand and supports sales on Amazon, your website and your own store.',g:[['Search Engine Optimization (SEO)','Keyword and competitor research|On-page optimization for pages and products|Technical SEO audits and fixes|Content strategy and blog planning|Local SEO and Google Business Profile optimization|Ethical link-building and authority growth'],['Paid Advertising','Google Search, Shopping and Display campaigns|YouTube and video advertising|Meta (Facebook and Instagram) ads|Retargeting and audience building|Budget allocation and bid optimization|ROAS and cost-per-lead tracking'],['Social Media Marketing','Platform and content strategy|Monthly content calendars|Posts, reels and carousel creatives|Community management|Influencer and creator coordination'],['Content, Email & WhatsApp Marketing','Blog, landing page and product copywriting|Email campaigns and automation flows|WhatsApp broadcast and follow-up campaigns|Lead nurturing sequences'],['Analytics & Conversion Tracking','GA4 and tag setup|Conversion and event tracking|Performance dashboards and reports|Conversion rate optimization (CRO) recommendations']],ideal:['New brands building awareness','D2C brands driving traffic to their own store','Amazon sellers reducing marketplace dependence','Businesses generating enquiries and leads'],out:['A clear channel strategy based on your goals and budget','Transparent reporting on spend, traffic and conversions','Campaigns refined continuously using real performance data']},
+{id:'web',ic:'code',t:'Web Development',q:'Does Your Website Build Trust and Generate Enquiries?',p:'Your website is often the first place a customer judges your business. We design and develop fast, mobile-friendly, search-friendly websites that explain what you do clearly and make it easy for visitors to take action.',g:[['Strategy & Design','Sitemap and page planning|Wireframes and UI/UX design|Brand-aligned visual design|Mobile-first, responsive layouts|Conversion-focused page structure'],['Development','Business websites and multi-page company sites|High-converting landing pages|Custom-coded or CMS-based builds|Reusable components and clean, maintainable code|Admin access so your team can update content'],['Performance & SEO Foundations','Fast loading and optimized images|Core Web Vitals focus|SEO-friendly structure, meta tags and schema|Accessibility basics|Analytics and tracking setup'],['Integrations','Contact forms and lead capture|WhatsApp and click-to-call buttons|CRM and email tool integration|Payment and booking integrations where needed|Third-party APIs and embeds'],['Launch, Security & Support','Domain, hosting and SSL setup|Testing across devices and browsers|Backups and security hardening|Post-launch fixes and updates|Ongoing maintenance plans']],ideal:['Businesses without a professional website','Brands with outdated or slow websites','Companies that need landing pages for campaigns','Teams that need a site they can manage themselves'],out:['A website aligned with your brand and goals','A structure that supports SEO and paid campaigns','A smooth handover with guidance on managing it']},
+{id:'ecom',ic:'cart',t:'Ecommerce Development',q:'Ready to Sell Directly to Your Customers?',p:'Marketplaces are powerful, but your own online store gives you control over brand, customer experience and customer relationships. We build ecommerce stores that are easy to manage, simple to buy from and ready to grow alongside your Amazon business.',g:[['Store Setup & Platforms','Shopify, WooCommerce or custom ecommerce builds|Platform recommendation based on your catalog and budget|Theme customization and brand-aligned design|Store structure, collections and navigation|Migration from an existing store or platform'],['Catalog & Product Management','Product upload and bulk import|Variants, sizes, colours and bundles|Product pages built to convert|Inventory and stock tracking setup|Product data structured for search and feeds'],['Checkout, Payments & Shipping','Secure, simple checkout experience|Payment gateway integration (UPI, cards, wallets, COD)|Shipping, courier and rate configuration|GST and tax setup|Order, return and refund workflows'],['Growth & Conversion Features','Discounts, coupons and offers|Abandoned cart recovery|Reviews and trust elements|Email and WhatsApp order updates|Store SEO and Google Shopping readiness'],['Integrations & Operations','Marketplace and inventory sync where supported|CRM, accounting and ERP connections|Analytics, pixel and conversion tracking|Staff training and documentation|Post-launch support and optimization']],ideal:['Amazon sellers launching their own D2C store','Brands moving from social selling to a proper store','Retailers taking inventory online','Businesses migrating to a better platform'],out:['A store you can manage without technical help','A buying journey designed to reduce drop-offs','A second sales channel that reduces dependence on marketplaces']}
+];
+const DP=[['Discover','We understand your business, audience, goals and budget.'],['Plan','We define scope, structure, timeline and success measures.'],['Design & Build','We create, develop and review each deliverable with you.'],['Launch','We test thoroughly, then go live with tracking in place.'],['Grow & Support','We monitor, optimize and support as your business evolves.']];
+const ck=a=>a.split('|').map(x=>`<li><span style="color:var(--acc2)">✓</span> ${x}</li>`).join('');
+$('#svcJump').innerHTML=`<button class="chip" data-go="svcGrid">Amazon Services</button>`+DS.map(d=>`<button class="chip" data-go="ds-${d.id}">${d.t}</button>`).join('');
+$('#dsvc').innerHTML=`<span class="eyebrow">Beyond Amazon</span><h2 class="text-3xl md:text-5xl font-extrabold mt-3 max-w-4xl">Digital Services That Grow Your Brand Everywhere Customers Look.</h2><p class="mute mt-4 max-w-3xl">Amazon is one channel. Our digital marketing, web development and ecommerce development services help you build visibility, trust and direct sales across the wider web.</p><div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">${DS.map((d,i)=>`<article id="ds-${d.id}" class="card p-6 rv flex flex-col" style="scroll-margin-top:100px"><div class="ico">${ic(d.ic)}</div><div class="eyebrow">${n(i)}</div><h2 class="text-xl font-extrabold mt-1">${d.t}</h2><h3 class="font-semibold mt-3 text-sm">${d.q}</h3><p class="mute text-sm mt-2">${d.p}</p><ul class="text-sm mute mt-3 space-y-1.5">${d.g.map(g=>`<li><span style="color:var(--acc2)">✓</span> ${g[0]}</li>`).join('')}</ul><details class="mt-4 rounded-xl p-3" style="background:rgba(10,124,165,.07)"><summary class="font-bold text-sm" style="color:var(--acc)"><span class="pl">+</span> Full details</summary>${d.g.map(g=>`<p class="text-sm font-bold mt-3">${g[0]}</p><ul class="text-sm mute mt-1 space-y-1">${ck(g[1])}</ul>`).join('')}<p class="text-xs font-bold mt-4" style="color:var(--acc)">IDEAL FOR</p><ul class="text-sm mute mt-1 space-y-1">${ck(d.ideal.join('|'))}</ul><p class="text-xs font-bold mt-4" style="color:var(--acc)">WHAT YOU CAN EXPECT</p><ul class="text-sm mute mt-1 space-y-1">${ck(d.out.join('|'))}</ul></details><a href="#contact" class="btn btn-o mt-auto self-start" style="margin-top:1.25rem">Discuss ${d.t} →</a></article>`).join('')}</div>
+<div class="mt-16"><span class="eyebrow">How We Deliver</span><h2 class="text-3xl md:text-4xl font-extrabold mt-3">A Clear Process From First Call to Launch and Beyond.</h2><div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 mt-8">${DP.map((s,i)=>`<div class="card p-5 rv"><div class="ico">${ic(STI[i])}</div><div class="eyebrow">${n(i)}</div><h3 class="font-bold text-lg mt-1">${s[0]}</h3><p class="mute text-sm mt-2">${s[1]}</p></div>`).join('')}</div></div>
+<div class="mt-16 rounded-3xl p-8 md:p-12 text-center dark-sec"><h2 class="text-3xl md:text-4xl font-extrabold">Need Amazon Growth and a Stronger Digital Presence?</h2><p class="text-white/70 mt-4 max-w-3xl mx-auto">Tell us about your business and goals. We’ll recommend the right mix of Amazon, digital marketing, website and ecommerce services.</p><a href="#contact" class="btn btn-p mt-6">Book a Consultation</a></div>
+<p class="text-xs mute mt-8 max-w-3xl">Results from marketing, SEO, websites and online stores depend on market conditions, budget, competition and execution. We do not guarantee rankings, traffic or sales.</p>`;
+document.addEventListener('click',e=>{const g=e.target.closest&&e.target.closest('[data-go]');if(g){const t=document.getElementById(g.dataset.go);if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}});
+
+const meta={home:["Sellorithm | Amazon Growth & Profitability Agency","Sellorithm helps brands build, manage and scale profitable Amazon businesses through PPC, SEO, listings and profitability analysis."],categories:["Amazon Category Experience | Sellorithm","Category-specific Amazon strategies across 11 categories, from apparel and electronics to beauty, kitchen and industrial products."],services:["Amazon, Digital Marketing, Web & Ecommerce Development Services | Sellorithm","End-to-end Amazon management plus digital marketing, web development and ecommerce development: SEO, PPC, social media, websites, online stores and analytics."],approach:["Our Approach to Amazon Growth | Sellorithm","A six-step approach from business audit to continuous optimization, built around profitable Amazon growth."],contact:["Book a Consultation | Sellorithm","Tell us about your Amazon products, challenges and goals. Book a consultation with Sellorithm."]};
+function route(){const h=(location.hash||'#home').slice(1);const k=meta[h]?h:'home';
+ document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+k));
+ document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+k));
+ document.title=meta[k][0];document.querySelector('meta[name=description]').content=meta[k][1];
+ $('#mm').classList.add('hidden');window.scrollTo(0,0);setTimeout(reveal,50);setTimeout(upd,60)}
+function upd(){const on=$('#p-approach').classList.contains('on'),sp=$('#sp');sp.style.display=on?'block':'none';if(!on)return;
+ const max=document.documentElement.scrollHeight-innerHeight;sp.style.width=(max>0?scrollY/max*100:0)+'%';
+ const cs=[...$('#appr').children];if(!cs.length)return;const a=cs[0],z=cs[cs.length-1];
+ const y0=a.offsetTop+a.offsetHeight/2,y1=z.offsetTop+z.offsetHeight/2,t=$('#atrack'),f=$('#afill');
+ t.style.top=f.style.top=y0+'px';t.style.height=(y1-y0)+'px';
+ const pos=innerHeight*.6-$('#aw').getBoundingClientRect().top;
+ f.style.height=Math.max(0,Math.min(y1-y0,pos-y0))+'px';
+ cs.forEach(el=>el.classList.toggle('done',el.offsetTop+el.offsetHeight/2<=pos))}
+addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}});
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.btn');if(!b)return;const r=b.getBoundingClientRect(),s=document.createElement('span'),d=Math.max(r.width,r.height);s.className='rip';s.style.cssText='width:'+d+'px;height:'+d+'px;left:'+(e.clientX-r.left-d/2)+'px;top:'+(e.clientY-r.top-d/2)+'px';b.appendChild(s);setTimeout(()=>s.remove(),650)});
+function reveal(){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');setTimeout(()=>e.target.style.transitionDelay='',900);io.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.page.on .rv:not(.in)').forEach((el,i)=>{el.style.transitionDelay=(i%6)*70+'ms';io.observe(el)})}
+addEventListener('hashchange',route);route();
+$('#mb').onclick=()=>{const m=$('#mm');m.classList.toggle('hidden');m.classList.toggle('flex')};
+//$('#cf').onsubmit=e=>{e.preventDefault();$('#ok').classList.remove('hidden');e.target.reset()};
+
+$('#cf').onsubmit=async e=>{
+  e.preventDefault();
+  const f=e.target, btn=f.querySelector('button[type=submit]'), ok=$('#ok');
+  if(f._honey.value) return;                 // spam trap
+  btn.disabled=true; btn.textContent='Sending…';
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/contact@sellorithm.com',{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify(Object.fromEntries(new FormData(f)))
+    });
+    const d=await r.json();
+    if(!r.ok||!(d.success===true||d.success==='true')) throw new Error();
+    ok.textContent='Thank you! We’ve received your enquiry and will be in touch soon.';
+    ok.style.color='var(--acc2)'; f.reset();
+  }catch(err){
+    ok.textContent='Sorry, something went wrong. Please email us at contact@sellorithm.com or chat on WhatsApp.';
+    ok.style.color='#d9534f';
+  }
+  ok.classList.remove('hidden');
+  btn.disabled=false; btn.textContent='Book a Consultation';
+};
+</script>
+</body>
+</html>
